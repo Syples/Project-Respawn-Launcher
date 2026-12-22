@@ -5,7 +5,7 @@ Pilot your Warden, capture factories and defend your Citadel in a real-time stra
 ## [⬇ Download World of War for Windows x64](https://github.com/Syples/World-of-War/releases/latest/download/World-of-War-LAN.zip)
 
 **Portable · 219 MB · Includes single-player and two-player LAN**  
-[Release notes](https://github.com/Syples/World-of-War/releases/latest) · [Update history](CHANGELOG.md)
+[Release notes](https://github.com/Syples/World-of-War/releases/latest) · [Update history](CHANGELOG.md) · [Discord](https://discord.gg/h5RrBNKQZf)
 
 ![A Warden placing a cannon turret near its Citadel. Green rings mark the construction range.](battlefield.jpg)
 
