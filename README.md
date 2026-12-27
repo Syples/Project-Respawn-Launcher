@@ -1,8 +1,6 @@
 # Project Respawn Launcher
 
-**Windows launcher preview** · [Discord](https://discord.gg/h5RrBNKQZf)
-
-The launcher download will appear here after both games pass their installation checks.
+[**Download Project Respawn for Windows**](https://updates.plonkade.com/launcher) · [File size and SHA-256](https://updates.plonkade.com/) · [Discord](https://discord.gg/h5RrBNKQZf)
 
 **Two strategy games, one Windows launcher.** Pick either game, install it and keep it up to date independently. The launcher is about **9.16 MB**. No account or tester code is required.
 
@@ -59,3 +57,10 @@ Open **Multiplayer → Online** in either game. Enter a nickname in **Your name*
 - **Play locally** — Choose **Multiplayer → Local** on the same network.
 
 Everyone needs the same game version. Keep the host connected for the match. Lobby screenshots show example players.
+
+<details>
+<summary>Windows download and verification</summary>
+
+The executable is unsigned. Compare its SHA-256 fingerprint with the value on the [download page](https://updates.plonkade.com/). GitHub’s **Download ZIP** contains this guide and its images. Use the Windows launcher to install the games.
+
+</details>

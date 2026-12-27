@@ -1,4 +1,18 @@
-# World of War — v1.1.0
+# Project Respawn releases
+
+[Download the Windows launcher](https://updates.plonkade.com/launcher) to install either game. To update an existing installation, select the game and choose **Check for updates**. Everyone in a multiplayer match needs the same version of that game.
+
+## Warlords Revamp 0.9.4
+
+- Host or join an online battle for up to four players. Choose a built-in battlefield or a random map.
+- Give your lobby a name. Public lobbies are open to everyone. Private lobbies appear in the list and require a code from the host.
+
+## World of War 1.2.3
+
+- Browse 22 maps, chat and see both players’ names in the lobby. When the guest selects **Ready**, the host can start the battle. Choosing a different map clears the ready check.
+- Host a public or private match for two players. Both games remember your last online name on this PC.
+
+## World of War 1.1.0
 **Base defenses, Warden controls and audio settings**
 
 ### 🛡️ Turret placement
@@ -15,4 +29,4 @@
 - Press **Esc** during a match to adjust **Music** and **SFX** separately. Changes take effect immediately and carry over to your next session.
 - Check the game version on the main menu or the Esc screen.
 
-**LAN players** — Both players need v1.1.0 to play together. Grab the latest ZIP before your next match.
+See the [local multiplayer guide](world-of-war-lan.md) for setup instructions.
