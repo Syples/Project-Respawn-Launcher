@@ -12,7 +12,7 @@ The launcher download will appear here after both games pass their installation 
 
 ![Warlords Revamp in Project Respawn](launcher.png)
 
-**Fantasy strategy** &nbsp; · &nbsp; **Up to 4 players online** &nbsp; · &nbsp; **3.97 GB download**
+**Version 0.9.4** &nbsp; · &nbsp; **Fantasy strategy** &nbsp; · &nbsp; **Up to 4 players online** &nbsp; · &nbsp; **3.97 GB download**
 
 Choose a hero, raise an army and claim mines to fuel your stronghold. Pick a faction and team, then fight over a built-in battlefield or try a random map. Online battles use standard heroes.
 
@@ -28,15 +28,17 @@ Choose a hero, raise an army and claim mines to fuel your stronghold. Pick a fac
 
 ![World of War in Project Respawn](world-launcher.png)
 
-**Real-time strategy** &nbsp; · &nbsp; **2 players online** &nbsp; · &nbsp; **221 MB download**
+**Version 1.2.3** &nbsp; · &nbsp; **Real-time strategy** &nbsp; · &nbsp; **2 players online** &nbsp; · &nbsp; **221 MB download**
 
-Pilot your Warden, capture factories and build defenses around your Citadel. Play through 22 battles across seven continents or challenge another commander online.
+Pilot your Warden, capture factories and build defenses around your Citadel. Play through 22 battles across seven continents or challenge another commander online. Host a lobby, chat with your opponent and choose a battlefield from the three-page map browser. The guest selects **Ready** and the host selects **Start Battle**. Changing maps clears the guest’s Ready check.
 
 <details>
-<summary>View the World of War battlefield and multiplayer lobby</summary>
+<summary>View the World of War battlefield, lobby and map browser</summary>
 
 ![A Warden placing a defensive turret near its Citadel](battlefield.jpg)
 ![World of War online directory showing host names, access and open seats](world-online.png)
+![Two named players chatting and viewing the selected battlefield](world-room.png)
+![The first page of the World of War map selector](world-maps.png)
 
 </details>
 
