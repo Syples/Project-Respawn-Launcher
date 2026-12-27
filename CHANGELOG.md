@@ -2,6 +2,13 @@
 
 [Download the Windows launcher](https://updates.plonkade.com/launcher) to install either game. To update an existing installation, select the game and choose **Check for updates**. Everyone in a multiplayer match needs the same version of that game.
 
+## Project Respawn Launcher 1.0.1
+
+- The launcher checks for updates at startup and downloads new versions in the background. It verifies each signed release before use. Restart when ready or keep playing and use the update next time.
+- The green CRT icon now has a transparent background in Windows and on both launcher tabs. The download is 8.26 MB.
+- Choose **Join Discord** from either tab to open the Project Respawn invite.
+- Already using 1.0.0? Close the old launcher and [download the new one](https://updates.plonkade.com/launcher). Your games and saved installation paths stay in place.
+
 ## Warlords Revamp 0.9.4
 
 - Host or join an online battle for up to four players. Choose a built-in battlefield or a random map.
