@@ -14,6 +14,12 @@
 - Host or join an online battle for up to four players. Choose a built-in battlefield or a random map.
 - Give your lobby a name. Public lobbies are open to everyone. Private lobbies appear in the list and require a code from the host.
 
+## World of War 1.2.4
+
+- All 22 campaign missions now have distinct layouts. The four North American maps stay the same. The other 18 get new routes, capture sites and mission briefings.
+- Fight around a lagoon in Reef Break, cross staggered bridges in Iron Crossing or break through the concentric ridges of Last Light.
+- Your campaign victories carry over. Both players should update to 1.2.4 before playing online.
+
 ## World of War 1.2.3
 
 - Browse 22 maps, chat and see both players’ names in the lobby. When the guest selects **Ready**, the host can start the battle. Choosing a different map clears the ready check.

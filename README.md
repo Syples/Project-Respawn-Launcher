@@ -26,9 +26,11 @@ Choose a hero, raise an army and claim mines to fuel your stronghold. Pick a fac
 
 ## World of War
 
+All 22 missions now have distinct battlefields. [See the campaign update](CHANGELOG.md).
+
 ![World of War in Project Respawn](world-launcher.png)
 
-**Version 1.2.3** &nbsp; · &nbsp; **Real-time strategy** &nbsp; · &nbsp; **2 players online** &nbsp; · &nbsp; **221 MB download**
+**Version 1.2.4** &nbsp; · &nbsp; **Real-time strategy** &nbsp; · &nbsp; **2 players online** &nbsp; · &nbsp; **219 MB download**
 
 Pilot your Warden, capture factories and build defenses around your Citadel. Play through 22 battles across seven continents or challenge another commander online. Host a lobby, chat with your opponent and choose a battlefield from the three-page map browser. The guest selects **Ready** and the host selects **Start Battle**. Changing maps clears the guest’s Ready check.
 
