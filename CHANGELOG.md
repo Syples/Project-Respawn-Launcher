@@ -9,6 +9,14 @@
 - Choose **Join Discord** from either tab to open the Project Respawn invite.
 - Already using 1.0.0? Close the old launcher and [download the new one](https://updates.plonkade.com/launcher). Your games and saved installation paths stay in place.
 
+## Warlords Revamp 0.9.5
+
+- Choose a UI scale from 70% to 100% in 5% steps under **Options → Picture**. Your choice is saved.
+- The minimap frame follows each map’s proportions. The shorter command bar and resource panels leave more of the battlefield visible. Resource icons line up with their values, and shadows follow the panel edges.
+- Use **− / +** beside the army count to switch between 0.5×, 0.75×, 1×, 2× and 4× in single-player battles. Multiplayer keeps the shared speed.
+- **F10** toggles the game menu. **Esc** cancels targeting or placement and closes open panels first. Options has a thumbs-down Back button in the lower-left footer.
+- The **T** attitude menu now fits above the command bar on first use. Back on the Online/Local screen returns to the main menu without opening Skirmish.
+
 ## Warlords Revamp 0.9.4
 
 - Host or join an online battle for up to four players. Choose a built-in battlefield or a random map.
