@@ -1,44 +1,44 @@
-# World of War
+# Project Respawn Launcher
 
-Pilot your Warden, capture factories and defend your Citadel in a real-time strategy game for Windows. Play solo against the AI or face a friend on the same network.
+**Windows preview** · [Discord](https://discord.gg/h5RrBNKQZf) · [Download World of War 1.1.0 for LAN](https://github.com/Syples/Project-Respawn-Launcher/releases/download/v1.1.0/World-of-War-LAN.zip)
 
-## [⬇ Download World of War for Windows x64](https://github.com/Syples/World-of-War/releases/latest/download/World-of-War-LAN.zip)
+The launcher is in final download and installation checks. The two-game download link will appear here once those checks pass.
 
-**Portable · 219 MB · Includes single-player and two-player LAN**  
-[Release notes](https://github.com/Syples/World-of-War/releases/latest) · [Update history](CHANGELOG.md) · [Discord](https://discord.gg/h5RrBNKQZf)
+Install and update **Warlords Revamp** and **World of War** from one Windows app. The launcher is about **9.16 MB**. Pick either game to download it separately. No account or tester code is required.
 
-![A Warden placing a cannon turret near its Citadel. Green rings mark the construction range.](battlefield.jpg)
+![The Project Respawn game selector with Warlords Revamp selected](launcher.png)
 
-## Start playing
+<details>
+<summary>See multiplayer in both games</summary>
 
-1. Download **World-of-War-LAN.zip** using the link above. GitHub’s **Code → Download ZIP** only includes the guide and screenshot.
-2. Right-click the downloaded game ZIP and choose **Extract All**.
-3. Open the **World of War** folder and double-click **World of War.exe**. Keep the **Game data** folder beside it.
-4. Choose **New Game** for solo play or **LAN Multiplayer** for two players.
+These previews use sample player and lobby names.
 
-No installation, game editor or GitHub account required.
+![Warlords lobby browser with public and private matches](warlords-online.png)
+![World of War multiplayer lobby browser](world-online.png)
 
-## Play with a friend
+</details>
 
-Connect both PCs to the same private Wi-Fi or Ethernet network. Check that the main menu shows the same version on both PCs.
+## How the launcher works
 
-- **Host** — Choose a battlefield and your local network address, then select **Host Game**. Give that address to the second player.
-- **Guest** — Enter the host’s address under **Join a Game** and select **Join Game**.
+1. Open **Project Respawn Launcher.exe**. Keep it where you want to run it. Windows x64 and .NET Framework 4.8 are required.
+2. Choose **Warlords** or **World of War** at the top. Select **Download** for a new installation or **Locate game** to use an existing copy.
+3. Choose **Play** to launch the selected game. Use **Check for updates** on each game’s tab to get its latest build.
 
-If Windows asks for network access, allow it on your private network. The match continues while the Esc menu is open in LAN play.
+Downloads show the percentage, speed, amount received and amount left. The launcher checks the file before installing. Updates use a new folder, so allow space for the archive, the new game and your previous copy.
 
-## Quick controls
+| Game | Download | Online players |
+| --- | ---: | ---: |
+| Warlords Revamp | About 3.97 GB | Up to 4 |
+| World of War | About 221 MB | 2 |
 
-| Action | Control |
-| --- | --- |
-| Select and center the Warden | Space |
-| Fly the Warden | WASD or right-click with the Warden selected |
-| Capture or repair | Hover over a neutral site or damaged friendly building |
-| Choose a repair target | H, then click the target |
-| Move the camera | Click or drag on the minimap |
-| Send the Warden | Shift-click on the minimap |
-| Explore automatically | Select one vehicle and press G |
-| Target a special | Q fighter, F bomber, R carrier or T Firewheel, then left-click |
-| Adjust Music and SFX | Esc during a match |
+## Play together
 
-For the full guide, open **Controls.md** in the extracted game folder.
+In either game choose **Multiplayer → Online**. Enter a display name in **Your name**. Use a nickname you're comfortable showing other players. If you host, the room list shows your display name alongside the lobby title.
+
+- **Host** — Name your lobby, choose **Public** or **Private** and create it.
+- **Join** — Find the lobby by title or host. Public lobbies let you join directly. For a private lobby, ask the host for the eight-character code. The code is never listed.
+- **Local** — Choose **Multiplayer → Local** to connect over your own network.
+
+Everyone needs the same game version. Keep the host connected for the match. Warlords uses standard heroes and built-in or random maps for online play.
+
+[World of War 1.1.0 legacy LAN guide](world-of-war-lan.md) · [Legacy release notes](CHANGELOG.md)
