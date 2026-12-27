@@ -1,22 +1,6 @@
-# World of War
+# World of War local multiplayer guide
 
-Pilot your Warden, capture factories and defend your Citadel in a real-time strategy game for Windows. Play solo against the AI or face a friend on the same network.
-
-## [⬇ Download World of War for Windows x64](https://github.com/Syples/Project-Respawn-Launcher/releases/download/v1.1.0/World-of-War-LAN.zip)
-
-**Portable · 219 MB · Includes single-player and two-player LAN**<br>
-[Release notes](https://github.com/Syples/Project-Respawn-Launcher/releases/tag/v1.1.0) · [Update history](CHANGELOG.md) · [Discord](https://discord.gg/h5RrBNKQZf)
-
-![A Warden placing a cannon turret near its Citadel. Green rings mark the construction range.](battlefield.jpg)
-
-## Start playing
-
-1. Download **World-of-War-LAN.zip** using the link above. GitHub’s **Code → Download ZIP** only includes the guide and screenshot.
-2. Right-click the downloaded game ZIP and choose **Extract All**.
-3. Open the **World of War** folder and double-click **World of War.exe**. Keep the **Game data** folder beside it.
-4. Choose **New Game** for solo play or **LAN Multiplayer** for two players.
-
-No installation, game editor or GitHub account required.
+Open World of War through the [Project Respawn Launcher](README.md). In the game, choose **Multiplayer → Local**.
 
 ## Play with a friend
 
