@@ -12,9 +12,11 @@
 
 ![Warlords Revamp in Project Respawn](launcher.png)
 
-**Version 0.9.5** &nbsp; · &nbsp; **Fantasy strategy** &nbsp; · &nbsp; **Up to 4 players online** &nbsp; · &nbsp; **3.94 GB download**
+**Version 0.9.5 · Build 6** &nbsp; · &nbsp; **Fantasy strategy** &nbsp; · &nbsp; **Up to 4 players online** &nbsp; · &nbsp; **3.94 GB download**
 
-Adjust the interface under **Options → Picture → UI scale**. Use **F10** to open the game menu or the **− / +** buttons beside the army count to change single-player speed. [Read the 0.9.5 changes](CHANGELOG.md#warlords-revamp-095).
+Already on 0.9.5 build 5? Choose **Check for updates** to get build 6 with effect timers and the single-player movement fix. [Read the 0.9.5 changes](CHANGELOG.md#warlords-revamp-095).
+
+Adjust the interface under **Options → Picture → UI scale**. Use **F10** to open the game menu or the **− / +** buttons beside the army count to change single-player speed.
 
 Choose a hero, raise an army and claim mines to fuel your stronghold. Pick a faction and team, then fight over a built-in battlefield or try a random map. Online battles use standard heroes.
 

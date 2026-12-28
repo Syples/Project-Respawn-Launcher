@@ -11,6 +11,14 @@
 
 ## Warlords Revamp 0.9.5
 
+### Build 6
+
+- In single-player, formations now regain speed when a slowing effect expires or the slowed unit leaves the group. Units still match the slowest member when **With its slowest** is selected. Multiplayer movement is unchanged.
+- Select troops to see active effects above the minimap. **Frozen (1/2) 0:05** means one of two selected troops is frozen for five more seconds. When timers differ, the countdown shows when the last affected unit recovers.
+- Choose **Check for updates** even if the game already shows version 0.9.5. The launcher lists the new release as **Build 6**.
+
+### Build 5
+
 - Choose a UI scale from 70% to 100% in 5% steps under **Options → Picture**. Your choice is saved.
 - The minimap frame follows each map’s proportions. The shorter command bar and resource panels leave more of the battlefield visible. Resource icons line up with their values, and shadows follow the panel edges.
 - Use **− / +** beside the army count to switch between 0.5×, 0.75×, 1×, 2× and 4× in single-player battles. Multiplayer keeps the shared speed.
