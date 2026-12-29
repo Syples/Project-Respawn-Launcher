@@ -4,6 +4,8 @@
 
 ## Project Respawn Launcher 1.0.3
 
+This security update helps protect players against attempts to replace game downloads with malicious files, including targeted attacks that use AI to assist with tampering.
+
 - The launcher now checks signed release details for both games and verifies the downloaded archive before installation. If verification fails, the installation stops.
 - The download service checks the launcher’s size and SHA-256 before sending it to your browser. Neither game needs to be reinstalled.
 
