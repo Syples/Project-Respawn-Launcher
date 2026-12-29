@@ -6,7 +6,6 @@
 
 - The launcher now checks signed release details for both games and verifies the downloaded archive before installation. If verification fails, the installation stops.
 - The download service checks the launcher’s size and SHA-256 before sending it to your browser. Neither game needs to be reinstalled.
-- Some security products flagged 1.0.2. The cause remains unresolved. If your security software blocks a file, leave it blocked and report the version and detection name.
 
 ## Project Respawn Launcher 1.0.1
 
