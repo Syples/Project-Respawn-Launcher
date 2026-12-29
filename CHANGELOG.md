@@ -2,6 +2,12 @@
 
 [Download the Windows launcher](https://updates.plonkade.com/launcher) to install either game. To update an existing installation, select the game and choose **Check for updates**. Everyone in a multiplayer match needs the same version of that game.
 
+## Project Respawn Launcher 1.0.3
+
+- The launcher now checks signed release details for both games and verifies the downloaded archive before installation. If verification fails, the installation stops.
+- The download service checks the launcher’s size and SHA-256 before sending it to your browser. Neither game needs to be reinstalled.
+- Some security products flagged 1.0.2. The cause remains unresolved. If your security software blocks a file, leave it blocked and report the version and detection name.
+
 ## Project Respawn Launcher 1.0.1
 
 - The launcher checks for updates at startup and downloads new versions in the background. It verifies each signed release before use. Restart when ready or keep playing and use the update next time.

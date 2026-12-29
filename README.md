@@ -2,7 +2,7 @@
 
 [**Download Project Respawn for Windows**](https://updates.plonkade.com/download/github) · [File size and SHA-256](https://updates.plonkade.com/) · [Discord](https://discord.gg/h5RrBNKQZf)
 
-**Two strategy games, one Windows launcher.** Pick either game, install it and keep it up to date independently. [Launcher 1.0.2](CHANGELOG.md) is **8.27 MB**. No account or tester code is required.
+**Two strategy games, one Windows launcher.** Pick either game, install it and keep it up to date independently. [Launcher 1.0.3](CHANGELOG.md) is **8.27 MB**. No account or tester code is required.
 
 **Optional statistics** are off by default. Choose **Stats off** to opt in or **Stats on** to stop sharing. The launcher sends a random installation ID, product, version, event time and activity such as downloads, installs, updates, launches and playtime. Website file transfers are counted separately.
 
@@ -52,7 +52,7 @@ Pilot your Warden, capture factories and build defenses around your Citadel. Pla
 
 ## Getting started
 
-1. Open **Project Respawn Launcher 1.0.2.exe** on Windows x64 with .NET Framework 4.8.
+1. Open **Project Respawn Launcher 1.0.3.exe** on Windows x64 with .NET Framework 4.8.
 2. Pick **Warlords** or **World of War** at the top. Choose **Download** for a new installation or **Locate game** to use an existing copy.
 3. Choose **Play**. The launcher remembers each game’s location. Switch tabs to install the other game whenever you like.
 
@@ -77,9 +77,9 @@ Everyone needs the same game version. Keep the host connected for the match. Lob
 
 The executable has no Windows publisher certificate. Compare its SHA-256 fingerprint with the value on the [download page](https://updates.plonkade.com/). For automatic launcher updates, the app verifies the signed release details and the downloaded file before opening it. GitHub’s **Download ZIP** contains the guide and artwork. Use the Windows launcher to install the games.
 
-**Launcher 1.0.2 SHA-256**
+**Launcher 1.0.3 SHA-256**
 
-`6e02766179e1760e002ff0fb300a930e0c61c8928b83725b14c5f3e4b91e9bd4`
+`1b22eac390d96ac45c173eb713c467cfc4854092fbf599ec1e13a09b380c1c8b`
 
 The [Windows icon](project-respawn.ico) is built into the launcher. If you use an older shortcut, point it to the new executable or create a new shortcut.
 
