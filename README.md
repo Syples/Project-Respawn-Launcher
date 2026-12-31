@@ -2,9 +2,9 @@
 
 [**Download Project Respawn for Windows**](https://updates.plonkade.com/download/github) · [File size and SHA-256](https://updates.plonkade.com/) · [Discord](https://discord.gg/h5RrBNKQZf)
 
-**Two strategy games, one Windows launcher.** Pick either game, install it and keep it up to date independently. [Launcher 1.0.3](CHANGELOG.md) is **8.27 MB**. No account or tester code is required.
+**Two strategy games, one Windows launcher.** Pick either game, install it and keep it up to date independently. [Launcher 1.0.4](CHANGELOG.md) is **8.28 MB**. No account or tester code is required.
 
-**Optional statistics** are off by default. Choose **Stats off** to opt in or **Stats on** to stop sharing. The launcher sends a random installation ID, product, version, event time and activity such as downloads, installs, updates, launches and playtime. Website file transfers are counted separately.
+**Optional statistics** are off by default. Open **Settings → Usage stats** to review or change your choice. The launcher sends a random installation ID, product, version, event time and activity such as downloads, installs, updates, launches and playtime. Website file transfers are counted separately.
 
 **Launcher updates are automatic from 1.0.1 onward.** If you have 1.0.0, download the launcher once more. Your installed games stay in place.
 
@@ -14,9 +14,9 @@
 
 ![Warlords Revamp in Project Respawn](launcher.png)
 
-**Version 0.9.5 · Build 6** &nbsp; · &nbsp; **Fantasy strategy** &nbsp; · &nbsp; **Up to 4 players online** &nbsp; · &nbsp; **3.94 GB download**
+**Version 0.9.6 · Build 7** &nbsp; · &nbsp; **Fantasy strategy** &nbsp; · &nbsp; **Up to 4 players online** &nbsp; · &nbsp; **3.97 GB download**
 
-Already on 0.9.5 build 5? Choose **Check for updates** to get build 6 with effect timers and the single-player movement fix. [Read the 0.9.5 changes](CHANGELOG.md#warlords-revamp-095).
+Choose **Check for updates** for build 7. Hold **Shift** to queue orders and see numbered flags. Press **Alt+V** to review the battle briefing. [Read the 0.9.6 changes](CHANGELOG.md#warlords-revamp-096).
 
 Adjust the interface under **Options → Picture → UI scale**. Use **F10** to open the game menu or the **− / +** buttons beside the army count to change single-player speed.
 
@@ -52,9 +52,10 @@ Pilot your Warden, capture factories and build defenses around your Citadel. Pla
 
 ## Getting started
 
-1. Open **Project Respawn Launcher 1.0.3.exe** on Windows x64 with .NET Framework 4.8.
-2. Pick **Warlords** or **World of War** at the top. Choose **Download** for a new installation or **Locate game** to use an existing copy.
-3. Choose **Play**. The launcher remembers each game’s location. Switch tabs to install the other game whenever you like.
+1. Open **Project Respawn Launcher 1.0.4.exe** on Windows x64 with .NET Framework 4.8.
+2. Pick **Warlords** or **World of War** at the top. Choose **Download** for a new installation or **Settings → Locate game** to use an existing copy.
+3. To create a Windows shortcut for both games, choose **Settings → Add to desktop**.
+4. Choose **Play**. The launcher remembers each game’s location. Switch tabs to install the other game whenever you like.
 
 The launcher checks for its own updates when you open it. It downloads and verifies a new version in the background. Choose **Restart to update launcher** when ready or let it open the update automatically next time. Keep using the same shortcut from 1.0.1 onward.
 
@@ -77,9 +78,9 @@ Everyone needs the same game version. Keep the host connected for the match. Lob
 
 The executable has no Windows publisher certificate. Compare its SHA-256 fingerprint with the value on the [download page](https://updates.plonkade.com/). For automatic launcher updates, the app verifies the signed release details and the downloaded file before opening it. GitHub’s **Download ZIP** contains the guide and artwork. Use the Windows launcher to install the games.
 
-**Launcher 1.0.3 SHA-256**
+**Launcher 1.0.4 SHA-256**
 
-`1b22eac390d96ac45c173eb713c467cfc4854092fbf599ec1e13a09b380c1c8b`
+`731f0ccb49a30f690d2fceec74c666495900e0c974522dd36ae108be548f9953`
 
 The [Windows icon](project-respawn.ico) is built into the launcher. If you use an older shortcut, point it to the new executable or create a new shortcut.
 

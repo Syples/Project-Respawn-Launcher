@@ -2,6 +2,24 @@
 
 [Download the Windows launcher](https://updates.plonkade.com/launcher) to install either game. To update an existing installation, select the game and choose **Check for updates**. Everyone in a multiplayer match needs the same version of that game.
 
+## Project Respawn Launcher 1.0.4
+
+- Choose **Settings → Add to desktop** to create a Windows shortcut for both games. The launcher leaves existing shortcuts in place.
+- **Settings** also contains **Locate game** for the selected title and **Usage stats** for optional data sharing.
+
+## Warlords Revamp 0.9.6
+
+### Build 7
+
+- Check victory conditions, restrictions and rewards in the battle briefing. Press **Alt+V** to review it. Online play continues during the briefing.
+- Hold **Shift** to queue orders. Numbered flags and a dotted route show where your selected units will go.
+- Treasure chests are 30% larger and glint when visible. Pickup range stays the same.
+- Sell purchased or looted potions individually at battle shops. Free potions and potions from older saves with no origin recorded can still be used. Battle shops use gold and campaign merchants use Crowns.
+- Sales ask for confirmation by default. For one-click sales, switch **Options → Playing → Confirm sales** off.
+- Automatic 3D resolution scaling helps limit graphics load on large displays. New players start on Medium. Existing graphics presets are preserved. Menus and background windows use lower frame limits.
+- Improved weather and scene cleanup. Local diagnostic logs help investigate unexpected exits.
+- Everyone in a multiplayer match needs build 7.
+
 ## Project Respawn Launcher 1.0.3
 
 This security update helps protect players against attempts to replace game downloads with malicious files, including targeted attacks that use AI to assist with tampering.
